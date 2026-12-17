@@ -36,6 +36,11 @@ Kandaree is a web-based ERP for the garment industry. It brings merchandising, p
 - Buyer-wise colour and sample type, own style and procurement team
 - Entry status, page-wise status relation and user approval configuration
 
+### Commercial & Accounts
+- Making LC and SC
+- Tracking LC to Shipment to BANK 
+- All Accounts related work
+
 ### Admin Control and Security
 - User information and group information
 - Security information and security rules
