@@ -62,7 +62,7 @@ flowchart LR
 
 | Static Info | Order Info | Procurement |
 |---|---|---|
-| ![Static Info menu](images/static-info.jpg) | ![Order Info menu](images/order-info.jpg) | ![Procurement menu](images/procurement.jpg) |
+| ![Static Info menu](static-info.jpg) | ![Order Info menu](order-info.jpg) | ![Procurement menu](procurement.jpg) |
 
 ## My Role
 
